@@ -127,7 +127,7 @@
     </a>
     <div class="pointer-events-auto flex items-center gap-2">
       <span id="slideCounter" class="hidden sm:inline-flex bg-white/90 backdrop-blur border border-slate-200/80 shadow-sm px-3 py-1.5 rounded-full text-xs font-medium text-slate-600">
-        1 / 7
+        1 / 6
       </span>
       <button onclick="window.print()" class="inline-flex items-center gap-1.5 bg-slate-900 hover:bg-blue-600 text-white text-xs font-medium px-3.5 py-1.5 rounded-full shadow-sm transition cursor-pointer">
         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -141,12 +141,11 @@
   <!-- Floating Right Navigation Dots -->
   <nav aria-label="Slide navigation" class="fixed right-3 sm:right-5 top-1/2 -translate-y-1/2 z-40 flex flex-col gap-3 no-print">
     <button class="nav-dot active w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="1" title="1. Cover"></button>
-    <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="2" title="2. Executive Summary"></button>
-    <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="3" title="3. System 1 Core"></button>
-    <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="4" title="4. Future Roadmap"></button>
-    <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="5" title="5. Milestones & Support"></button>
-    <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="6" title="6. Compliance & Scope"></button>
-    <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="7" title="7. Next Steps"></button>
+    <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="2" title="2. Overview & Scope"></button>
+    <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="3" title="3. Future Roadmap"></button>
+    <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="4" title="4. Payment & Support"></button>
+    <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="5" title="5. Compliance & Scope"></button>
+    <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="6" title="6. Next Steps"></button>
   </nav>
 
   <!-- Floating Bottom Prev / Next Buttons -->
@@ -189,7 +188,7 @@
       <div class="flex flex-wrap gap-2.5 sm:gap-3 mb-10 text-xs sm:text-sm">
         <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-800/80 border border-slate-700 text-slate-200">
           <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
-          Prepared by [Your Name / Developer Brand]
+          Prepared by Mark (Durban Full-Stack)
         </span>
         <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-800/80 border border-slate-700 text-slate-200">
           <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
@@ -208,7 +207,7 @@
       <!-- CTA Button -->
       <div class="flex flex-wrap items-center gap-4 no-print">
         <a href="#2" class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white font-semibold px-6 py-3.5 rounded-xl shadow-lg shadow-blue-600/25 transition">
-          Start Presentation
+          Explore Scope &amp; Pricing
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
           </svg>
@@ -219,145 +218,15 @@
   </section>
 
   <!-- ========================================== -->
-  <!-- SLIDE 2: EXECUTIVE SUMMARY & AUG SNAPSHOT  -->
+  <!-- SLIDE 2: OVERVIEW & SYSTEM 1 CORE (P1-P5)  -->
   <!-- ========================================== -->
-  <section id="2" data-slide="2" class="slide bg-white border-b border-slate-200/80">
-    <div class="max-w-6xl mx-auto w-full">
-      <div class="mb-8">
-        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">02 / Executive Summary</span>
-        <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 mt-2">Replacing Fragmented Spreadsheets with Audited Operations</h2>
-        <p class="text-slate-600 mt-3 max-w-3xl leading-relaxed">
-          We propose a modern, cloud-hosted <strong class="text-slate-800">ASP.NET Core Razor Pages + Azure SQL</strong> platform built for mobile-first field crews and management—working seamlessly alongside your existing Python / Streamlit / SQLite reporting tool rather than disrupting current workflows.
-        </p>
-      </div>
-
-      <!-- KPI Cards from AUGUST 2026.xlsx -->
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 mb-8">
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm">
-          <div class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Purchase Orders (Aug 2026)</div>
-          <div class="text-3xl font-extrabold text-slate-900">R542,481.45</div>
-          <div class="text-xs text-slate-500 mt-2">Fiber Technicians workbook baseline</div>
-        </div>
-
-        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm">
-          <div class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Total Tracked Costs</div>
-          <div class="text-3xl font-extrabold text-blue-600">R167,733.99</div>
-          <div class="text-xs text-slate-500 mt-2">Labour, OHC, Vehicle, Material &amp; Tracker</div>
-        </div>
-
-        <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-6 shadow-sm">
-          <div class="text-xs font-semibold uppercase tracking-wider text-emerald-700 mb-2">Indicative Profit &amp; Margin</div>
-          <div class="text-2xl sm:text-3xl font-extrabold text-emerald-700">~R374,747–375,314</div>
-          <div class="inline-flex items-center gap-1.5 mt-2 px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold">
-            ~69.1% Indicative Margin
-          </div>
-        </div>
-      </div>
-
-      <!-- Cost Breakdown Bars + Pain Points Solved -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        <!-- Horizontal Bar Breakdown -->
-        <div class="lg:col-span-7 bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
-          <div class="flex items-center justify-between mb-5">
-            <h3 class="text-base font-bold text-slate-900">Tracked Cost Category Breakdown</h3>
-            <span class="text-xs font-medium text-slate-500">AUGUST 2026.xlsx</span>
-          </div>
-
-          <div class="space-y-4">
-            <!-- Labour -->
-            <div>
-              <div class="flex justify-between text-xs sm:text-sm font-medium mb-1">
-                <span class="text-slate-700">Labour</span>
-                <span class="text-slate-900 font-semibold">R76,656.74 <span class="text-slate-400 font-normal">(45.7%)</span></span>
-              </div>
-              <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
-                <div class="h-full bg-blue-600 rounded-full" style="width: 45.7%;"></div>
-              </div>
-            </div>
-
-            <!-- OHC -->
-            <div>
-              <div class="flex justify-between text-xs sm:text-sm font-medium mb-1">
-                <span class="text-slate-700">Overheads (OHC)</span>
-                <span class="text-slate-900 font-semibold">R54,248.15 <span class="text-slate-400 font-normal">(32.3%)</span></span>
-              </div>
-              <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
-                <div class="h-full bg-slate-700 rounded-full" style="width: 32.3%;"></div>
-              </div>
-            </div>
-
-            <!-- Vehicle -->
-            <div>
-              <div class="flex justify-between text-xs sm:text-sm font-medium mb-1">
-                <span class="text-slate-700">Vehicle Costs</span>
-                <span class="text-slate-900 font-semibold">R29,770.41 <span class="text-slate-400 font-normal">(17.7%)</span></span>
-              </div>
-              <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
-                <div class="h-full bg-emerald-500 rounded-full" style="width: 17.7%;"></div>
-              </div>
-            </div>
-
-            <!-- Material -->
-            <div>
-              <div class="flex justify-between text-xs sm:text-sm font-medium mb-1">
-                <span class="text-slate-700">Material</span>
-                <span class="text-slate-900 font-semibold">R6,491.70 <span class="text-slate-400 font-normal">(3.9%)</span></span>
-              </div>
-              <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
-                <div class="h-full bg-amber-500 rounded-full" style="width: 3.9%;"></div>
-              </div>
-            </div>
-
-            <!-- Tracker -->
-            <div>
-              <div class="flex justify-between text-xs sm:text-sm font-medium mb-1">
-                <span class="text-slate-700">Tracker</span>
-                <span class="text-slate-900 font-semibold">R567.00 <span class="text-slate-400 font-normal">(0.3%)</span></span>
-              </div>
-              <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
-                <div class="h-full bg-indigo-400 rounded-full" style="width: 1.5%;"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Pain Points Solved -->
-        <div class="lg:col-span-5 bg-slate-900 text-white rounded-2xl p-6 shadow-sm flex flex-col justify-between">
-          <div>
-            <h3 class="text-base font-bold mb-4 text-emerald-400">Spreadsheet Pain Points Solved</h3>
-            <ul class="space-y-3.5 text-sm text-slate-300">
-              <li class="flex items-start gap-3">
-                <span class="mt-1 w-5 h-5 rounded-full bg-blue-500/20 text-blue-400 flex items-center justify-center shrink-0 text-xs font-bold">1</span>
-                <span><strong class="text-white">Multi-block AUG tables:</strong> Replaced with normalized SQL records, crew timestamp syncing &amp; audited exports.</span>
-              </li>
-              <li class="flex items-start gap-3">
-                <span class="mt-1 w-5 h-5 rounded-full bg-blue-500/20 text-blue-400 flex items-center justify-center shrink-0 text-xs font-bold">2</span>
-                <span><strong class="text-white">Mixed VEHICLE-2026 columns:</strong> Standardized cost-per-km, cached API route distances &amp; manual km overrides.</span>
-              </li>
-              <li class="flex items-start gap-3">
-                <span class="mt-1 w-5 h-5 rounded-full bg-blue-500/20 text-blue-400 flex items-center justify-center shrink-0 text-xs font-bold">3</span>
-                <span><strong class="text-white">Blank Diesel Cost tab:</strong> Estimated fuel calculations linked directly to each call and vehicle booking.</span>
-              </li>
-            </ul>
-          </div>
-          <div class="mt-6 pt-4 border-t border-slate-700/70 text-xs text-slate-400">
-            Protecting six-figure monthly margins with real-time visibility.
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========================================== -->
-  <!-- SLIDE 3: SYSTEM 1 CORE (PHASES 1-5)        -->
-  <!-- ========================================== -->
-  <section id="3" data-slide="3" class="slide bg-slate-50 border-b border-slate-200/80">
+  <section id="2" data-slide="2" class="slide bg-slate-50 border-b border-slate-200/80">
     <div class="max-w-6xl mx-auto w-full">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-blue-600">03 / System 1 Core Platform</span>
+          <span class="text-xs font-bold uppercase tracking-widest text-blue-600">02 / Overview &amp; System 1 Core</span>
           <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 mt-2">Phase-Gated Core Build (Phases 1–5)</h2>
-          <p class="text-slate-600 mt-2 max-w-2xl">Each phase is scoped, built, demoed, and invoiced independently so you see value immediately without waiting months.</p>
+          <p class="text-slate-600 mt-2 max-w-2xl">Cloud-hosted ASP.NET Core Razor Pages + Azure SQL platform built for crew tracking, call materials, face verification, vehicle/fuel bookings, and profitability reporting.</p>
         </div>
         <div class="inline-flex items-center gap-2 text-xs font-medium text-slate-500 bg-white border border-slate-200 px-3 py-1.5 rounded-full shrink-0">
           Tap any phase to inspect deliverables
@@ -449,7 +318,7 @@
           </button>
           <div class="accordion-content px-5 sm:px-6 pb-4">
             <p class="text-sm text-slate-600 leading-relaxed pt-1 border-t border-slate-100">
-              Vehicle registry, checkout/return photos, route distance API with DB caching plus manual km entry fallback, and estimated fuel/cost calculation linked directly to each call. <em>(Live GPS hardware tracking excluded.)</em>
+              Vehicle registry, checkout/return photos, route distance API with DB caching plus manual km entry fallback, and estimated fuel/cost calculation linked directly to each call. <em>(Live GPS hardware installation excluded; optional Live GPS Tracker API/ping add-on available below.)</em>
             </p>
           </div>
         </div>
@@ -477,23 +346,42 @@
         </div>
       </div>
 
-      <!-- Optional AI Add-On Toggle Card -->
-      <label for="aiAddonToggle" class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white border-2 border-dashed border-blue-300 hover:border-blue-500 rounded-2xl p-5 mb-5 cursor-pointer transition shadow-sm">
-        <div class="flex items-start gap-3.5">
-          <input id="aiAddonToggle" type="checkbox" class="mt-1 w-5 h-5 accent-blue-600 rounded cursor-pointer" />
-          <div>
-            <div class="inline-flex items-center gap-2">
-              <span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-blue-50 text-blue-700">Optional Add-On A</span>
-              <span class="text-xs text-slate-500">~2–4 Weeks</span>
+      <!-- Optional Add-Ons Toggle Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
+        <label for="gpsAddonToggle" class="flex items-start justify-between gap-4 bg-white border-2 border-dashed border-emerald-300 hover:border-emerald-500 rounded-2xl p-5 cursor-pointer transition shadow-sm">
+          <div class="flex items-start gap-3.5">
+            <input id="gpsAddonToggle" type="checkbox" class="addon-toggle mt-1 w-5 h-5 accent-emerald-600 rounded cursor-pointer" data-price="10000" data-label="Live GPS Tracker" data-weeks="2" />
+            <div>
+              <div class="inline-flex items-center gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Optional Add-On</span>
+                <span class="text-xs text-slate-500">~2–3 Weeks</span>
+              </div>
+              <h3 class="font-bold text-slate-900 mt-1">Live GPS Vehicle Tracker Integration</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">API ingestion from an existing GPS provider or browser/phone-based location ping. <em>Physical GPS hardware installation excluded.</em></p>
             </div>
-            <h3 class="font-bold text-slate-900 mt-1">Internal AI Assistant Chatbot (Gemini-backed)</h3>
-            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Read-only natural-language Q&amp;A over structured reporting views (hours, margins, stock, active crews, fuel estimates) with strict query guardrails.</p>
           </div>
-        </div>
-        <div class="text-right shrink-0">
-          <span class="font-extrabold text-blue-600 text-lg">+R8,000</span>
-        </div>
-      </label>
+          <div class="text-right shrink-0">
+            <span class="font-extrabold text-emerald-600 text-lg">+R10,000</span>
+          </div>
+        </label>
+
+        <label for="aiAddonToggle" class="flex items-start justify-between gap-4 bg-white border-2 border-dashed border-blue-300 hover:border-blue-500 rounded-2xl p-5 cursor-pointer transition shadow-sm">
+          <div class="flex items-start gap-3.5">
+            <input id="aiAddonToggle" type="checkbox" class="addon-toggle mt-1 w-5 h-5 accent-blue-600 rounded cursor-pointer" data-price="8000" data-label="AI Chatbot" data-weeks="2" />
+            <div>
+              <div class="inline-flex items-center gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-blue-50 text-blue-700">Optional Add-On</span>
+                <span class="text-xs text-slate-500">~2–4 Weeks</span>
+              </div>
+              <h3 class="font-bold text-slate-900 mt-1">Internal AI Assistant Chatbot</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Read-only Q&amp;A over structured reporting views (hours, margins, stock, active crews, fuel estimates) with query guardrails.</p>
+            </div>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="font-extrabold text-blue-600 text-lg">+R8,000</span>
+          </div>
+        </label>
+      </div>
 
       <!-- Dynamic Highlight Total Bar -->
       <div class="bg-slate-900 text-white rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-lg">
@@ -503,19 +391,19 @@
         </div>
         <div class="text-left sm:text-right">
           <div id="system1Total" class="text-3xl sm:text-4xl font-extrabold tracking-tight">R76,000</div>
-          <div id="system1Badge" class="text-xs text-slate-400 mt-0.5">Toggle AI Add-On above to include</div>
+          <div id="system1Badge" class="text-xs text-slate-400 mt-0.5">Toggle optional add-ons above to include</div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ========================================== -->
-  <!-- SLIDE 4: FUTURE ROADMAP (PHASES 6-7)       -->
+  <!-- SLIDE 3: FUTURE ROADMAP (PHASES 6-7)       -->
   <!-- ========================================== -->
-  <section id="4" data-slide="4" class="slide bg-white border-b border-slate-200/80">
+  <section id="3" data-slide="3" class="slide bg-white border-b border-slate-200/80">
     <div class="max-w-6xl mx-auto w-full">
       <div class="mb-8">
-        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">04 / Future Roadmap</span>
+        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">03 / Future Roadmap</span>
         <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 mt-2">Post-Launch Expansion Phases (Indicative)</h2>
         <p class="text-slate-600 mt-2 max-w-3xl">Quoted and scoped separately once System 1 is live and operational workflows have stabilized.</p>
       </div>
@@ -576,8 +464,8 @@
             <div class="text-xl sm:text-2xl font-extrabold text-white">R146,000</div>
           </div>
           <div class="bg-blue-600/30 border border-blue-400/40 rounded-xl p-3">
-            <div class="text-xs text-blue-200">Incl. AI Add-On</div>
-            <div class="text-xl sm:text-2xl font-extrabold text-white">R154,000</div>
+            <div class="text-xs text-blue-200">Core + Add-Ons + P6–7</div>
+            <div class="text-xl sm:text-2xl font-extrabold text-white">R164,000</div>
           </div>
         </div>
       </div>
@@ -585,59 +473,42 @@
   </section>
 
   <!-- ========================================== -->
-  <!-- SLIDE 5: PAYMENT CALCULATOR & SUPPORT      -->
+  <!-- SLIDE 4: PAYMENT CALCULATOR & SUPPORT      -->
   <!-- ========================================== -->
-  <section id="5" data-slide="5" class="slide bg-slate-50 border-b border-slate-200/80">
+  <section id="4" data-slide="4" class="slide bg-slate-50 border-b border-slate-200/80">
     <div class="max-w-6xl mx-auto w-full">
       <div class="mb-8">
-        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">05 / Milestones &amp; Support</span>
-        <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 mt-2">Payment Milestone Calculator &amp; Post-Launch Care</h2>
-        <p class="text-slate-600 mt-2 max-w-3xl">Every phase uses a transparent <strong class="text-slate-800">40% Deposit / 30% Staging Demo / 30% Sign-Off</strong> billing structure.</p>
+        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">04 / Payment &amp; Support</span>
+        <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 mt-2">20 / 80 Payment Terms &amp; Post-Launch Care</h2>
+        <p class="text-slate-600 mt-2 max-w-3xl">Simple structure: <strong class="text-slate-800">20% deposit upfront</strong> to kick off, and <strong class="text-slate-800">80% balance on delivery</strong> of the final product.</p>
       </div>
 
       <!-- Interactive Calculator -->
       <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm mb-8">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
           <div>
-            <h3 class="font-bold text-slate-900 text-lg">Interactive Phase Calculator</h3>
-            <p class="text-xs text-slate-500">Select a phase below to calculate exact Rand milestones</p>
+            <h3 class="font-bold text-slate-900 text-lg">Interactive 20 / 80 Payment Calculator</h3>
+            <p id="calcScopeLabel" class="text-xs text-slate-500">Synced with your System 1 add-on selections (Core: R76,000)</p>
           </div>
           <select id="phaseSelect" class="bg-slate-50 border border-slate-300 rounded-xl px-4 py-2.5 text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer">
-            <option value="22000" data-label="Phase 1: Crew, Call & Rate Tracker">Phase 1 — R22,000</option>
-            <option value="16000" data-label="Phase 2: Call Material Logging">Phase 2 — R16,000</option>
-            <option value="14000" data-label="Phase 3: Face Verification">Phase 3 — R14,000</option>
-            <option value="12000" data-label="Phase 4: Vehicle & Fuel Package">Phase 4 — R12,000</option>
-            <option value="12000" data-label="Phase 5: Profitability Analytics">Phase 5 — R12,000</option>
-            <option value="76000" data-label="Full System 1 Core (Phases 1–5)">Full Core (P1–P5) — R76,000</option>
+            <option value="synced" selected>Synced System 1 Total (Dynamic)</option>
+            <option value="76000">Core Only (P1–P5) — R76,000</option>
+            <option value="22000">Phase 1 Only — R22,000</option>
+            <option value="12000">Phase 4 Only — R12,000</option>
           </select>
         </div>
 
-        <!-- Quick-select pill buttons -->
-        <div class="flex flex-wrap gap-2 mb-6 no-print">
-          <button type="button" data-amount="22000" class="calc-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white cursor-pointer transition">P1: R22k</button>
-          <button type="button" data-amount="16000" class="calc-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer transition">P2: R16k</button>
-          <button type="button" data-amount="14000" class="calc-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer transition">P3: R14k</button>
-          <button type="button" data-amount="12000" class="calc-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer transition">P4: R12k</button>
-          <button type="button" data-amount="12000" class="calc-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer transition">P5: R12k</button>
-          <button type="button" data-amount="76000" class="calc-pill px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer transition">Full Core: R76k</button>
-        </div>
-
-        <!-- 3 Milestone Cards -->
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <!-- 2 Milestone Cards (20% / 80%) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div class="bg-blue-50/70 border border-blue-200 rounded-xl p-5">
-            <div class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-1">40% Deposit</div>
-            <div id="depositAmt" class="text-2xl sm:text-3xl font-extrabold text-slate-900">R8,800</div>
-            <div class="text-xs text-slate-600 mt-1">To initiate phase kickoff</div>
-          </div>
-          <div class="bg-slate-50 border border-slate-200 rounded-xl p-5">
-            <div class="text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">30% Staging Demo</div>
-            <div id="stagingAmt" class="text-2xl sm:text-3xl font-extrabold text-slate-900">R6,600</div>
-            <div class="text-xs text-slate-600 mt-1">Upon feature-complete review</div>
+            <div class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-1">20% Upfront Deposit</div>
+            <div id="depositAmt" class="text-3xl font-extrabold text-slate-900">R15,200</div>
+            <div class="text-xs text-slate-600 mt-1">Due on proposal sign-off to initiate build</div>
           </div>
           <div class="bg-emerald-50/70 border border-emerald-200 rounded-xl p-5">
-            <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1">30% Sign-Off</div>
-            <div id="signoffAmt" class="text-2xl sm:text-3xl font-extrabold text-slate-900">R6,600</div>
-            <div class="text-xs text-slate-600 mt-1">On production deployment</div>
+            <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1">80% On Final Delivery</div>
+            <div id="deliveryAmt" class="text-3xl font-extrabold text-slate-900">R60,800</div>
+            <div class="text-xs text-slate-600 mt-1">Due upon final product handover &amp; deployment</div>
           </div>
         </div>
       </div>
@@ -647,7 +518,7 @@
         <div class="bg-slate-900 text-white rounded-2xl p-6 shadow-md relative overflow-hidden">
           <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-semibold mb-3">Recommended</span>
           <h3 class="text-xl font-bold mb-1">Monthly Support Retainer</h3>
-          <div class="text-3xl font-extrabold text-emerald-400 mb-3">R1,950 <span class="text-sm font-normal text-slate-400">/ month</span></div>
+          <div class="text-3xl font-extrabold text-emerald-400 mb-3">R1,500 <span class="text-sm font-normal text-slate-400">/ month</span></div>
           <p class="text-sm text-slate-300 leading-relaxed">
             Uptime monitoring, DB backup checks, bug fixes, and minor UI/report tweaks. Extra development hours billed at <strong class="text-white">R325 / hour</strong>.
           </p>
@@ -656,6 +527,23 @@
         <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
           <span class="inline-block px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold mb-3">Pay-As-You-Go</span>
           <h3 class="text-xl font-bold text-slate-900 mb-1">Ad-Hoc Support Alternative</h3>
+          <div class="text-3xl font-extrabold text-slate-900 mb-3">R350 <span class="text-sm font-normal text-slate-500">/ hour</span></div>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            No monthly commitment. Billed in 30-minute increments (1-hour minimum callout/session) for updates, fixes, or enhancements.
+          </p>
+        </div>
+      </div>
+
+      <div class="text-xs text-slate-500 bg-white border border-slate-200 rounded-xl px-4 py-3">
+        <strong class="text-slate-700">Client-Paid Third-Party Cloud &amp; API Costs:</strong> Azure/hosting, mapping APIs, storage, GPS APIs, and verification APIs are billed directly to 3 Core Electrical's own accounts to ensure 100% data ownership.
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- SLIDE 5: COMPLIANCE, ASSUMPTIONS & SCOPE   -->
+  <!-- ========================================== -->
+  <section id="5" data-slide="5" class="slide bg-white border-b border-slate-200/80">
           <div class="text-3xl font-extrabold text-slate-900 mb-3">R350 <span class="text-sm font-normal text-slate-500">/ hour</span></div>
           <p class="text-sm text-slate-600 leading-relaxed">
             No monthly commitment. Billed in 30-minute increments (1-hour minimum callout/session) for updates, fixes, or enhancements.
@@ -710,7 +598,7 @@
           </div>
           <h3 class="text-lg font-bold text-slate-900 mb-2">Vehicle Tracking Scope</h3>
           <p class="text-sm text-slate-600 leading-relaxed">
-            Phase 4 covers vehicle bookings, checkout/return photos, cached API or manual route distances, and estimated fuel costs linked to each call. <strong>Live GPS hardware telemetry</strong> (e.g., real-time moving map trackers) is excluded and would be quoted separately.
+            Phase 4 covers vehicle bookings, checkout/return photos, cached API or manual route distances, and estimated fuel costs linked to each call. <strong>Live GPS Vehicle Tracker Integration</strong> is available as an optional +R10,000 add-on (API/ping only; hardware installation excluded).
           </p>
         </div>
 
@@ -731,30 +619,32 @@
   <!-- ========================================== -->
   <!-- SLIDE 7: NEXT STEPS & ACCEPTANCE           -->
   <!-- ========================================== -->
-  <section id="7" data-slide="7" class="slide bg-grid-dark text-white">
+  <!-- SLIDE 6: NEXT STEPS & ACCEPTANCE           -->
+  <!-- ========================================== -->
+  <section id="6" data-slide="6" class="slide bg-grid-dark text-white">
     <div class="max-w-5xl mx-auto w-full">
       <div class="mb-10">
-        <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">07 / Next Steps</span>
+        <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">06 / Next Steps</span>
         <h2 class="text-2xl sm:text-4xl font-bold mt-2">Simple 3-Step Kickoff</h2>
-        <p class="text-slate-300 mt-2 max-w-2xl">Start small with Phase 1, verify results in staging, and expand phase-by-phase on your schedule.</p>
+        <p class="text-slate-300 mt-2 max-w-2xl">Lock in System 1 with a 20% deposit, review staging demos, and settle the 80% balance upon final delivery.</p>
       </div>
 
       <!-- 3-Step Flow -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-10">
         <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6">
           <div class="w-9 h-9 rounded-full bg-blue-600 text-white font-bold text-sm flex items-center justify-center mb-4">1</div>
-          <h3 class="font-bold text-lg mb-2">Confirm Phase 1 SOW</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">Align on crew roles, rate formulas, PO allocation logic, and commercial sign-off.</p>
+          <h3 class="font-bold text-lg mb-2">Confirm Scope &amp; Add-Ons</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">Align on crew roles, rate formulas, PO allocation rules, and optional GPS/AI add-ons.</p>
         </div>
         <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6">
           <div class="w-9 h-9 rounded-full bg-blue-600 text-white font-bold text-sm flex items-center justify-center mb-4">2</div>
-          <h3 class="font-bold text-lg mb-2">Sign-Off &amp; 40% Deposit</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">Approve Phase 1 and settle the initial <strong class="text-white">R8,800</strong> deposit to reserve build capacity.</p>
+          <h3 class="font-bold text-lg mb-2">20% Deposit Kickoff</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">Approve the proposal and settle the initial <strong class="text-white">R15,200</strong> deposit (Core) to start development.</p>
         </div>
         <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6">
           <div class="w-9 h-9 rounded-full bg-emerald-500 text-slate-950 font-bold text-sm flex items-center justify-center mb-4">3</div>
-          <h3 class="font-bold text-lg mb-2">Kickoff &amp; Staging Demos</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">Weekly progress updates, live Azure staging demos, and structured UAT sign-off.</p>
+          <h3 class="font-bold text-lg mb-2">Delivery &amp; 80% Balance</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">Review live Azure staging builds, sign off on go-live, and settle the remaining 80% balance.</p>
         </div>
       </div>
 
@@ -763,19 +653,19 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-3 text-sm">
           <div>
             <span class="text-xs uppercase tracking-wider text-slate-400 block">Prepared By</span>
-            <span class="font-semibold text-white">Mark Ramautar</span>
+            <span class="font-semibold text-white">Mark (Durban Full-Stack)</span>
           </div>
           <div>
             <span class="text-xs uppercase tracking-wider text-slate-400 block">Client Contact</span>
-            <span class="font-semibold text-white">3 Core Electrical</span>
+            <span class="font-semibold text-white">[Client Contact] — 3 Core Electrical</span>
           </div>
           <div>
             <span class="text-xs uppercase tracking-wider text-slate-400 block">Email</span>
-            <span class="font-semibold text-blue-300">ramautarmark4@gmail.com</span>
+            <span class="font-semibold text-blue-300">[Email]</span>
           </div>
           <div>
             <span class="text-xs uppercase tracking-wider text-slate-400 block">Phone</span>
-            <span class="font-semibold text-white">0837894237</span>
+            <span class="font-semibold text-white">[Phone]</span>
           </div>
         </div>
 
@@ -828,7 +718,6 @@
         }
       }
 
-      // Observe visible slide on scroll
       const observer = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
@@ -842,14 +731,12 @@
       );
       slides.forEach((s) => observer.observe(s));
 
-      // Nav dots & arrows
       navDots.forEach((dot) => {
         dot.addEventListener('click', () => goToSlide(Number(dot.dataset.target)));
       });
       if (prevBtn) prevBtn.addEventListener('click', () => goToSlide(currentSlide - 1));
       if (nextBtn) nextBtn.addEventListener('click', () => goToSlide(currentSlide + 1));
 
-      // Keyboard navigation
       window.addEventListener('keydown', (e) => {
         if (['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
         if (e.key === 'ArrowRight' || e.key === 'PageDown') {
@@ -861,7 +748,6 @@
         }
       });
 
-      // Handle initial hash on load
       const initialHash = Number(window.location.hash.replace('#', ''));
       if (initialHash >= 1 && initialHash <= totalSlides) {
         setTimeout(() => goToSlide(initialHash), 100);
@@ -869,7 +755,6 @@
         updateUI(1);
       }
 
-      // Accordion behavior (Slide 3)
       document.querySelectorAll('.accordion-toggle').forEach((btn) => {
         btn.addEventListener('click', () => {
           const item = btn.closest('.accordion-item');
@@ -877,75 +762,73 @@
         });
       });
 
-      // Optional AI Add-On Toggle (Slide 3)
-      const aiToggle = document.getElementById('aiAddonToggle');
+      // Optional Add-Ons + Dynamic Payment Sync
+      const CORE_TOTAL = 76000;
+      const addonToggles = Array.from(document.querySelectorAll('.addon-toggle'));
       const system1Total = document.getElementById('system1Total');
       const system1Subtitle = document.getElementById('system1Subtitle');
       const system1Badge = document.getElementById('system1Badge');
-
-      if (aiToggle) {
-        aiToggle.addEventListener('change', () => {
-          if (aiToggle.checked) {
-            system1Total.textContent = 'R84,000';
-            system1Subtitle.textContent = 'Core Phases 1–5 + Optional AI Add-On • Est. ~19–30 Weeks (velocity-dependent)';
-            system1Badge.textContent = 'Includes R8,000 Gemini AI Assistant Add-On';
-            system1Badge.className = 'text-xs text-emerald-400 mt-0.5 font-medium';
-          } else {
-            system1Total.textContent = 'R76,000';
-            system1Subtitle.textContent = 'Core Phases 1–5 • Est. ~17–26 Weeks (part-time, velocity-dependent)';
-            system1Badge.textContent = 'Toggle AI Add-On above to include';
-            system1Badge.className = 'text-xs text-slate-400 mt-0.5';
-          }
-        });
-      }
-
-      // Interactive Payment Milestone Calculator (Slide 5)
       const phaseSelect = document.getElementById('phaseSelect');
-      const calcPills = Array.from(document.querySelectorAll('.calc-pill'));
+      const calcScopeLabel = document.getElementById('calcScopeLabel');
       const depositAmt = document.getElementById('depositAmt');
-      const stagingAmt = document.getElementById('stagingAmt');
-      const signoffAmt = document.getElementById('signoffAmt');
+      const deliveryAmt = document.getElementById('deliveryAmt');
 
       function formatZar(val) {
         return 'R' + Math.round(val).toLocaleString('en-ZA');
       }
 
-      function updateCalculator(amount) {
-        const num = Number(amount) || 22000;
-        depositAmt.textContent = formatZar(num * 0.4);
-        stagingAmt.textContent = formatZar(num * 0.3);
-        signoffAmt.textContent = formatZar(num * 0.3);
+      function getSyncedSystem1Total() {
+        const extra = addonToggles.reduce((sum, el) => sum + (el.checked ? Number(el.dataset.price || 0) : 0), 0);
+        return CORE_TOTAL + extra;
       }
 
-      if (phaseSelect) {
-        phaseSelect.addEventListener('change', (e) => {
-          updateCalculator(e.target.value);
-          calcPills.forEach((p) => {
-            const active = p.dataset.amount === e.target.value;
-            p.classList.toggle('bg-blue-600', active);
-            p.classList.toggle('text-white', active);
-            p.classList.toggle('bg-slate-100', !active);
-            p.classList.toggle('text-slate-700', !active);
-          });
-        });
+      function updateCalculator() {
+        const syncedTotal = getSyncedSystem1Total();
+        const selected = phaseSelect ? phaseSelect.value : 'synced';
+        const amount = selected === 'synced' ? syncedTotal : Number(selected) || CORE_TOTAL;
+
+        if (depositAmt) depositAmt.textContent = formatZar(amount * 0.2);
+        if (deliveryAmt) deliveryAmt.textContent = formatZar(amount * 0.8);
+
+        if (calcScopeLabel) {
+          if (selected === 'synced') {
+            calcScopeLabel.textContent = `Synced with your System 1 total (${formatZar(syncedTotal)})`;
+          } else {
+            calcScopeLabel.textContent = `Fixed selection (${formatZar(amount)})`;
+          }
+        }
       }
 
-      calcPills.forEach((pill) => {
-        pill.addEventListener('click', () => {
-          const val = pill.dataset.amount;
-          if (phaseSelect) phaseSelect.value = val;
-          updateCalculator(val);
-          calcPills.forEach((p) => {
-            const active = p === pill;
-            p.classList.toggle('bg-blue-600', active);
-            p.classList.toggle('text-white', active);
-            p.classList.toggle('bg-slate-100', !active);
-            p.classList.toggle('text-slate-700', !active);
-          });
-        });
-      });
+      function updateAddOnsUI() {
+        const activeLabels = addonToggles.filter((el) => el.checked).map((el) => el.dataset.label);
+        const total = getSyncedSystem1Total();
 
-      updateCalculator(22000);
+        if (system1Total) system1Total.textContent = formatZar(total);
+
+        if (activeLabels.length === 0) {
+          if (system1Subtitle) system1Subtitle.textContent = 'Core Phases 1–5 • Est. ~17–26 Weeks (part-time, velocity-dependent)';
+          if (system1Badge) {
+            system1Badge.textContent = 'Toggle optional add-ons above to include';
+            system1Badge.className = 'text-xs text-slate-400 mt-0.5';
+          }
+        } else {
+          const extraWeeks = addonToggles.reduce((sum, el) => sum + (el.checked ? Number(el.dataset.weeks || 0) : 0), 0);
+          if (system1Subtitle) {
+            system1Subtitle.textContent = `Core Phases 1–5 + ${activeLabels.join(' + ')} • Est. ~${17 + extraWeeks}–${26 + extraWeeks} Weeks`;
+          }
+          if (system1Badge) {
+            system1Badge.textContent = `Includes ${formatZar(total - CORE_TOTAL)} in optional add-ons`;
+            system1Badge.className = 'text-xs text-emerald-400 mt-0.5 font-medium';
+          }
+        }
+
+        updateCalculator();
+      }
+
+      addonToggles.forEach((el) => el.addEventListener('change', updateAddOnsUI));
+      if (phaseSelect) phaseSelect.addEventListener('change', updateCalculator);
+
+      updateAddOnsUI();
     })();
   </script>
 </body>
