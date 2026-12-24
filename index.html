@@ -70,7 +70,7 @@
       opacity: 0;
     }
     .accordion-item.open .accordion-content {
-      max-height: 520px;
+      max-height: 580px;
       opacity: 1;
     }
     .accordion-item.open .accordion-chevron {
@@ -140,7 +140,7 @@
     <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="3" title="03. System 1 Core"></button>
     <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="4" title="04. HR & Stock Expansion"></button>
     <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="5" title="05. Costing Matrix"></button>
-    <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="6" title="06. Payment & Support"></button>
+    <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="6" title="06. Payment, Hosting & Support"></button>
     <button class="nav-dot w-2.5 h-2.5 rounded-full bg-slate-400/60 hover:bg-blue-500 transition-all cursor-pointer" data-target="7" title="07. Compliance & Next Steps"></button>
   </nav>
 
@@ -231,39 +231,39 @@
           </thead>
           <tbody class="divide-y divide-slate-200 text-slate-700">
             <tr class="hover:bg-slate-50">
-              <td class="py-3.5 px-4 font-semibold text-slate-900">Inaccurate timesheets &amp; manual crew tracking</td>
-              <td class="py-3.5 px-4">Missed or inflated hours, slow payroll/billing prep, and no single record tying engineers to specific job calls.</td>
-              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-xs font-bold mr-1">P1</span> Centralised job/call check-in &amp; out, supervisor group sync, accurate automated timesheets, and audited Excel exports.</td>
+              <td class="py-3.5 px-4 font-semibold text-slate-900">Different staff pay rates &amp; crew time logging</td>
+              <td class="py-3.5 px-4">Engineers earn different hourly rates, and manual sheets make it hard for supervisors to log accurate times for everyone on a call.</td>
+              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-xs font-bold mr-1">P1</span> Per-employee hourly rates, supervisor crew time logging for all attached staff, accurate timesheets, Reports page &amp; Excel (.xlsx) exports.</td>
             </tr>
             <tr class="hover:bg-slate-50">
               <td class="py-3.5 px-4 font-semibold text-slate-900">Buddy-punching &amp; phone-sharing time fraud</td>
               <td class="py-3.5 px-4">Employees can log in on another employee's phone to record hours they didn't actually work, inflating labour costs.</td>
-              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-xs font-bold mr-1">P3</span> Anti-fraud camera facial verification tied to live check-in, audit trail, POPIA consent tracking, and supervised fallback.</td>
+              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-xs font-bold mr-1">P3</span> Anti-fraud camera facial verification tied to live check-in, audit trail, POPIA consent tracking, Reports page &amp; supervised fallback.</td>
             </tr>
             <tr class="hover:bg-slate-50">
               <td class="py-3.5 px-4 font-semibold text-slate-900">Unrecorded materials used on calls</td>
               <td class="py-3.5 px-4">Consumables and equipment used on-site go unbilled or miscounted, quietly draining job profit margins.</td>
-              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-xs font-bold mr-1">P2</span> Call-level material &amp; equipment logging with unit-cost snapshots, photo proof, and low-stock threshold alerts.</td>
+              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-xs font-bold mr-1">P2</span> Call-level material &amp; equipment logging with unit-cost snapshots, photo proof, low-stock alerts, Reports page &amp; Excel exports.</td>
             </tr>
             <tr class="hover:bg-slate-50">
               <td class="py-3.5 px-4 font-semibold text-slate-900">Unmonitored vehicle usage &amp; fuel costs</td>
               <td class="py-3.5 px-4">Vehicle booking clashes, unverified mileage, and inaccurate travel/fuel allocation across jobs.</td>
-              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-xs font-bold mr-1">P4</span> Vehicle registry, booking calendar, checkout/return photos, cached route distance API, and fuel cost per call.</td>
+              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-xs font-bold mr-1">P4</span> Vehicle registry, booking calendar, checkout/return photos, cached route distance API, fuel cost per call &amp; Fleet Reports page.</td>
             </tr>
             <tr class="hover:bg-slate-50">
               <td class="py-3.5 px-4 font-semibold text-slate-900">No visibility into top-earning vs. costly staff</td>
               <td class="py-3.5 px-4">Management can't easily see which employee brings in the most revenue, who costs the most, or the exact breakdown why.</td>
-              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-xs font-bold mr-1">P5</span> Profitability dashboard &amp; employee leaderboards showing revenue vs. labour, materials, fuel/distance, and overhead splits.</td>
+              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-blue-50 text-blue-700 text-xs font-bold mr-1">P5</span> Master Executive Reports &amp; Analytics page + employee leaderboards showing revenue vs. labour, materials, fuel/distance, and overhead splits.</td>
             </tr>
             <tr class="hover:bg-slate-50">
-              <td class="py-3.5 px-4 font-semibold text-slate-900">Missed HR document &amp; certificate expiries</td>
-              <td class="py-3.5 px-4">Compliance risk from expired licences, medicals, safety certs, or contracts slipping through the cracks unnoticed.</td>
-              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 text-xs font-bold mr-1">P6</span> HR document hub with automated dashboard &amp; email alerts (next month / 30 days, next week / 7 days, and overdue).</td>
+              <td class="py-3.5 px-4 font-semibold text-slate-900">Missed HR expiries, leave &amp; doc requests</td>
+              <td class="py-3.5 px-4">Compliance risk from lapsed licences/medicals, ad-hoc leave requests, and staff chasing HR for payslips or tax certificates.</td>
+              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 text-xs font-bold mr-1">P6</span> Base HR vault + 30/7-day expiry alerts + basic leave approvals (in R220k roadmap); optional add-ons for payslip/tax-cert self-service &amp; advanced leave rules.</td>
             </tr>
             <tr class="hover:bg-slate-50">
-              <td class="py-3.5 px-4 font-semibold text-slate-900">No end-to-end warehouse &amp; stock control</td>
-              <td class="py-3.5 px-4">Stock shrinkage, surprise shortages, and no clear audit trail of stock moving from suppliers &rarr; warehouse &rarr; vehicles &rarr; site.</td>
-              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 text-xs font-bold mr-1">P7</span> Full stock management, logistics &amp; live inventory ledger (transfers, reservations, returns, PO reconciliation &amp; QR/barcodes).</td>
+              <td class="py-3.5 px-4 font-semibold text-slate-900">No end-to-end warehouse, stock &amp; wear tracking</td>
+              <td class="py-3.5 px-4">Stock shrinkage, surprise shortages, untracked vehicle/call deductions, and no record of equipment age or degradation.</td>
+              <td class="py-3.5 px-4"><span class="inline-block px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 text-xs font-bold mr-1">P7</span> Live stock ledger tied to vehicle bookings &amp; calls, stock-in, dated inspection photos; optional add-on for dedicated asset wear/age timelines.</td>
             </tr>
           </tbody>
         </table>
@@ -280,7 +280,7 @@
         <div>
           <span class="text-xs font-bold uppercase tracking-widest text-blue-600">03 / System 1 Core (R300/hr Transparent Rate)</span>
           <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 mt-2">Phase-Gated Core Build (Phases 1–5)</h2>
-          <p class="text-slate-600 mt-2 max-w-2xl">Every phase lists exact estimated hours at <strong>R300/hour</strong>, what <strong>is included</strong>, and what <strong>is excluded</strong> so scope stays crystal clear.</p>
+          <p class="text-slate-600 mt-2 max-w-2xl">Every phase lists exact estimated hours at <strong>R300/hour</strong>, includes a dedicated <strong>Reports page</strong> with downloadable <strong>Excel (.xlsx)</strong> exports, and clearly defines what <strong>is excluded</strong>.</p>
         </div>
         <div class="inline-flex items-center gap-2 text-xs font-medium text-slate-500 bg-white border border-slate-200 px-3 py-1.5 rounded-full shrink-0">
           Tap any phase to view Included vs. Not Included
@@ -309,9 +309,10 @@
                 <div class="font-bold text-emerald-700 mb-1">&#10003; What IS Included</div>
                 <ul class="space-y-1 text-slate-600 list-disc pl-4">
                   <li>Azure SQL DB, App Service hosting setup &amp; role-based logins (Admin, Supervisor, Technician).</li>
-                  <li>Job/call creation, crew assignment &amp; supervisor group check-in/out synced across attached crew members.</li>
-                  <li>Accurate automated timesheets per employee &amp; per call, with hourly rate calculation and hours accumulation.</li>
-                  <li>Site &amp; equipment photo uploads (Azure Blob Storage), external email notifications, and audited Excel exports.</li>
+                  <li>Job/call creation, crew assignment &amp; <strong>supervisor crew time logging</strong>—recording/adjusting check-in, check-out, and call hours for everyone attached to that call with edit audit history.</li>
+                  <li><strong>Individual employee hourly rates</strong> (different pay rates per staff member) for accurate automated timesheets and cost accumulation.</li>
+                  <li>Site &amp; equipment photo uploads (Azure Blob Storage) and external email notifications.</li>
+                  <li>Dedicated <strong>Calls &amp; Timesheets Reports page</strong> with full employee timesheet, rate, hours, and job summaries—all <strong>downloadable as Excel (.xlsx)</strong>.</li>
                 </ul>
               </div>
               <div>
@@ -348,7 +349,8 @@
                 <ul class="space-y-1 text-slate-600 list-disc pl-4">
                   <li>Log materials, consumables, and equipment directly against each active job call.</li>
                   <li>Unit-cost snapshots, photo proof, role permissions &amp; validation rules.</li>
-                  <li>Basic low-stock threshold alerts and updated Excel exports reflecting call material costs.</li>
+                  <li>Basic low-stock threshold alerts.</li>
+                  <li><strong>Materials &amp; Equipment Reports page</strong> showing usage and costs per call, <strong>downloadable as Excel (.xlsx)</strong>.</li>
                 </ul>
               </div>
               <div>
@@ -385,6 +387,7 @@
                   <li>Live camera facial verification tied to arrival/departure so employees <strong>cannot use another employee's phone</strong> to fraudulently log time.</li>
                   <li>POPIA technical safeguards: encrypted verification references, consent status tracking &amp; full audit logs.</li>
                   <li>Admin enrollment controls &amp; mandatory non-biometric fallback (PIN / QR / supervisor override) for opt-out staff.</li>
+                  <li><strong>Attendance &amp; Verification Audit Reports page</strong> (check-in logs, flagged mismatches, POPIA consent status), <strong>downloadable as Excel (.xlsx)</strong>.</li>
                 </ul>
               </div>
               <div>
@@ -421,6 +424,7 @@
                   <li>Vehicle registry, booking calendar with double-booking/conflict prevention &amp; checkout/return photos.</li>
                   <li>Route distance API integration with database caching (reduces API fees) + manual km fallback.</li>
                   <li>Automated trip &amp; fuel cost estimates linked directly to each job call.</li>
+                  <li><strong>Fleet &amp; Fuel Reports page</strong> (bookings, trips, cached distances, fuel estimates per vehicle/call), <strong>downloadable as Excel (.xlsx)</strong>.</li>
                 </ul>
               </div>
               <div>
@@ -455,8 +459,8 @@
                 <div class="font-bold text-emerald-700 mb-1">&#10003; What IS Included</div>
                 <ul class="space-y-1 text-slate-600 list-disc pl-4">
                   <li>Per-call cost vs. PO/revenue breakdown &amp; expense % splits (Labour, Material, Vehicle/Fuel, OHC, Tracker).</li>
-                  <li><strong>Employee Value &amp; Cost Reports:</strong> identify which employee brings in the <strong>most revenue</strong> and who is the <strong>most costly</strong>, with drill-down reasons (hours logged, hourly rate, overtime, call margins, materials &amp; travel linked to their jobs).</li>
-                  <li>Filterable dashboards by date, client, job, and crew replacing manual spreadsheets.</li>
+                  <li><strong>Employee Value &amp; Cost Reports:</strong> identify which employee brings in the <strong>most revenue</strong> and who is the <strong>most costly</strong>, with drill-down reasons (individual hourly rates, hours logged, overtime, call margins, materials &amp; travel linked to their jobs).</li>
+                  <li>Master <strong>Executive Reports &amp; Analytics page</strong> consolidating all modules—filterable by date, client, job, and crew, <strong>downloadable as Excel (.xlsx)</strong>.</li>
                 </ul>
               </div>
               <div>
@@ -479,7 +483,7 @@
             <div>
               <span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Optional Add-On &bull; 40 hrs @ R300/hr</span>
               <h3 class="font-bold text-slate-900 mt-1">Live GPS Vehicle Tracker Integration</h3>
-              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">API ingestion from an existing GPS provider or browser/phone location ping. <em>Physical GPS hardware excluded.</em></p>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">API ingestion from an existing GPS provider or browser/phone location ping, plus Excel export of tracking logs. <em>Physical GPS hardware excluded.</em></p>
             </div>
           </div>
           <span class="font-extrabold text-emerald-600 text-lg shrink-0">+R12,000</span>
@@ -519,54 +523,102 @@
     <div class="max-w-6xl mx-auto w-full">
       <div class="mb-8">
         <span class="text-xs font-bold uppercase tracking-widest text-blue-600">04 / Expanded Modules (Phases 6 &amp; 7)</span>
-        <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 mt-2">HR Compliance Alerts &amp; Full Stock Control</h2>
-        <p class="text-slate-600 mt-2 max-w-3xl">Detailed operational modules built to plug directly into System 1 once the core platform is live.</p>
+        <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 mt-2">HR Compliance, Leave, Self-Service Add-Ons &amp; Stock Control</h2>
+        <p class="text-slate-600 mt-2 max-w-3xl">The <strong>R220,000</strong> roadmap keeps Phase 6 and Phase 7 lean as base scopes, with clearly priced <strong>add-ons</strong> so extra self-service portals or asset-wear timelines scale transparently.</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-        <!-- Phase 6: HR & Document Expiry -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+        <!-- Phase 6: Base HR + Optional Add-Ons -->
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-7 flex flex-col justify-between shadow-sm hover:border-blue-300 transition">
           <div>
             <div class="flex items-center justify-between mb-3">
-              <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Phase 6 &bull; 150 hrs @ R300/hr</span>
-              <span class="text-xs font-medium text-slate-500">~4–6 Weeks</span>
+              <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">Phase 6 Base &bull; 150 hrs @ R300/hr</span>
+              <span class="text-xs font-medium text-slate-500">~5–7 Weeks</span>
             </div>
-            <h3 class="text-xl font-bold text-slate-900 mb-2">HR &amp; Employee Document Expiry System</h3>
-            <p class="text-sm text-slate-600 mb-4 leading-relaxed">A centralised digital compliance hub storing every employee's critical documents—ID copies, contracts, driver's licences, electrical certifications, wireman's licences, medicals, and safety inductions—with <strong>proactive expiry alerting</strong> so nothing lapses unexpectedly.</p>
-            <div class="font-bold text-xs uppercase tracking-wider text-emerald-700 mb-2">&#10003; Included Capabilities</div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">HR Profiles, Document Vault, Expiry Alerts &amp; Basic Leave</h3>
+            <p class="text-sm text-slate-600 mb-4 leading-relaxed">A practical HR hub inspired by <strong>Sage HR and Zoho People</strong>—covering staff profiles, sensitive HR files, <strong>proactive document expiry alerts</strong>, and <strong>basic leave requests/approvals</strong> inside the R220,000 roadmap.</p>
+            <div class="font-bold text-xs uppercase tracking-wider text-emerald-700 mb-2">&#10003; Included in Base Phase 6</div>
             <ul class="space-y-1.5 text-sm text-slate-700 mb-4">
-              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-2 shrink-0"></span> <span><strong>Automated Expiry Alerts &amp; Notifications:</strong> Email + dashboard warnings for documents expiring <strong>next month (30 days)</strong>, <strong>next week (7 days)</strong>, or <strong>overdue</strong>.</span></li>
-              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-2 shrink-0"></span> <span><strong>Compliance Status Dashboard:</strong> Instant red/amber/green view of every employee's readiness before dispatching them to site.</span></li>
-              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-2 shrink-0"></span> <span><strong>Digital Employee Vault:</strong> Secure role-restricted upload, versioning, and expiry date tracking per document type.</span></li>
+              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-2 shrink-0"></span> <span><strong>Employee Profiles &amp; Sensitive Vault:</strong> Upload IDs, contracts, medicals, wireman's/driver's licences, and role-gated HR files.</span></li>
+              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-2 shrink-0"></span> <span><strong>Automated Expiry Alerts:</strong> Email + dashboard warnings for documents expiring <strong>next month (30 days)</strong>, <strong>next week (7 days)</strong>, or <strong>overdue</strong>.</span></li>
+              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-2 shrink-0"></span> <span><strong>Basic Leave Requests &amp; Approvals:</strong> Employees submit leave requests; managers approve/reject with simple balance tracking.</span></li>
+              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-2 shrink-0"></span> <span><strong>HR &amp; Leave Reports Page:</strong> Compliance readiness, expiry lists, and leave summaries, <strong>downloadable as Excel (.xlsx)</strong>.</span></li>
             </ul>
-            <p class="text-xs text-rose-700 bg-rose-50 border border-rose-100 rounded-lg px-3 py-2"><strong>Not Included:</strong> Automated payroll calculation/payslip filing, UIF/PAYE SARS submissions, or recruiting job boards.</p>
+
+            <!-- Phase 6 Optional Add-Ons -->
+            <div class="space-y-2.5 mb-4">
+              <label for="payslipAddonToggle" class="flex items-start justify-between gap-3 bg-white border-2 border-dashed border-emerald-300 hover:border-emerald-500 rounded-xl p-3.5 cursor-pointer transition">
+                <div class="flex items-start gap-2.5">
+                  <input id="payslipAddonToggle" type="checkbox" class="hr-addon-toggle mt-0.5 w-4 h-4 accent-emerald-600 rounded cursor-pointer" data-price="10000" data-label="Payslip & Tax-Cert Portal" />
+                  <div>
+                    <div class="text-xs font-bold text-slate-900">Phase 6 Add-On: Self-Service Payslip &amp; Tax-Cert Vault</div>
+                    <p class="text-xs text-slate-600">Per-employee PDF downloads (payslips, IRP5/tax certs), POPIA access logs &amp; HR upload batching.</p>
+                  </div>
+                </div>
+                <span class="font-extrabold text-emerald-600 text-sm shrink-0">+R10,000</span>
+              </label>
+
+              <label for="leaveRulesAddonToggle" class="flex items-start justify-between gap-3 bg-white border-2 border-dashed border-blue-300 hover:border-blue-500 rounded-xl p-3.5 cursor-pointer transition">
+                <div class="flex items-start gap-2.5">
+                  <input id="leaveRulesAddonToggle" type="checkbox" class="hr-addon-toggle mt-0.5 w-4 h-4 accent-blue-600 rounded cursor-pointer" data-price="8000" data-label="Advanced Leave & Dispatch Rules" />
+                  <div>
+                    <div class="text-xs font-bold text-slate-900">Phase 6 Add-On: Advanced Leave &amp; Call-Clash Rules</div>
+                    <p class="text-xs text-slate-600">Accrual calendars, carry-over policies, multi-level approvals &amp; automatic dispatch blocks.</p>
+                  </div>
+                </div>
+                <span class="font-extrabold text-blue-600 text-sm shrink-0">+R8,000</span>
+              </label>
+            </div>
+
+            <p class="text-xs text-rose-700 bg-rose-50 border border-rose-100 rounded-lg px-3 py-2"><strong>Not Included:</strong> Payroll calculation engines, automated SARS/EMP201 tax filing, or generating tax certificates from scratch.</p>
           </div>
           <div class="pt-4 mt-4 border-t border-slate-200 flex items-baseline justify-between">
-            <span class="text-2xl font-extrabold text-slate-900">R45,000</span>
-            <span class="text-xs text-slate-500">150 hrs &times; R300/hr</span>
+            <div>
+              <span id="phase6TotalDisplay" class="text-2xl font-extrabold text-slate-900">R45,000</span>
+              <span id="phase6AddonNote" class="text-xs text-slate-500 ml-2">Base Phase 6</span>
+            </div>
+            <span class="text-xs text-slate-500">150 hrs base @ R300/hr</span>
           </div>
         </div>
 
-        <!-- Phase 7: Logistics & Stock Control -->
+        <!-- Phase 7: Logistics & Stock Control + Optional Asset Wear Add-On -->
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-7 flex flex-col justify-between shadow-sm hover:border-blue-300 transition">
           <div>
             <div class="flex items-center justify-between mb-3">
-              <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold">Phase 7 &bull; 160 hrs @ R300/hr</span>
+              <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold">Phase 7 Base &bull; 160 hrs @ R300/hr</span>
               <span class="text-xs font-medium text-slate-500">~6–8 Weeks</span>
             </div>
-            <h3 class="text-xl font-bold text-slate-900 mb-2">Stock Management, Logistics &amp; Stock Control</h3>
-            <p class="text-sm text-slate-600 mb-4 leading-relaxed">Full warehouse-to-site inventory control expanding beyond Phase 2's call-level logging into a live, auditable stock ledger so management can see <strong>exactly what stock you have, where it is, who booked it out, and what was returned</strong>.</p>
-            <div class="font-bold text-xs uppercase tracking-wider text-blue-700 mb-2">&#10003; Included Capabilities</div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Stock Management, Logistics &amp; Call/Vehicle Deductions</h3>
+            <p class="text-sm text-slate-600 mb-4 leading-relaxed">Full warehouse-to-site inventory control linked to <strong>vehicle bookings and active job calls</strong>—so stock-in, reservations, deductions, returns, and dated inspection photos stay auditable.</p>
+            <div class="font-bold text-xs uppercase tracking-wider text-blue-700 mb-2">&#10003; Included in Base Phase 7</div>
             <ul class="space-y-1.5 text-sm text-slate-700 mb-4">
-              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 shrink-0"></span> <span><strong>Multi-Location Stock Balances:</strong> Real-time quantities across main warehouse, storerooms, and site vehicles/vans.</span></li>
-              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 shrink-0"></span> <span><strong>Full Movement Audit Trail:</strong> Stock-in (receiving), job reservations, issues/deductions, transfers, returns, credits, and variance adjustments.</span></li>
-              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 shrink-0"></span> <span><strong>Supplier / PO Reconciliation &amp; QR/Barcodes:</strong> Match supplier deliveries against POs, reorder alerts, and camera/QR scanning for quick dispatch.</span></li>
+              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 shrink-0"></span> <span><strong>Stock-In &amp; Call/Vehicle Deductions:</strong> Add purchased stock, reserve items for vehicles/calls, deduct usage, and log returns/credits.</span></li>
+              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 shrink-0"></span> <span><strong>Multi-Location Balances &amp; Audit Trail:</strong> Real-time quantities across warehouse, storerooms, and site vehicles with dated condition photos.</span></li>
+              <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2 shrink-0"></span> <span><strong>Stock &amp; Logistics Reports Page:</strong> Stock-on-hand, movement audit trails, transfers, returns, and PO reconciliation, <strong>downloadable as Excel (.xlsx)</strong>.</span></li>
             </ul>
+
+            <!-- Phase 7 Optional Add-On -->
+            <div class="mb-4">
+              <label for="assetWearAddonToggle" class="flex items-start justify-between gap-3 bg-white border-2 border-dashed border-amber-300 hover:border-amber-500 rounded-xl p-3.5 cursor-pointer transition">
+                <div class="flex items-start gap-2.5">
+                  <input id="assetWearAddonToggle" type="checkbox" class="p7-addon-toggle mt-0.5 w-4 h-4 accent-amber-600 rounded cursor-pointer" data-price="7500" data-label="Asset Age & Degradation Timelines" />
+                  <div>
+                    <div class="text-xs font-bold text-slate-900">Phase 7 Add-On: Equipment &amp; Vehicle Wear Timelines</div>
+                    <p class="text-xs text-slate-600">Per-unit serial/asset profiles, usage counters, age alerts &amp; side-by-side degradation photo timelines.</p>
+                  </div>
+                </div>
+                <span class="font-extrabold text-amber-700 text-sm shrink-0">+R7,500</span>
+              </label>
+            </div>
+
             <p class="text-xs text-rose-700 bg-rose-50 border border-rose-100 rounded-lg px-3 py-2"><strong>Not Included:</strong> Physical barcode scanner hardware, label printers, or third-party courier/ERP integrations.</p>
           </div>
           <div class="pt-4 mt-4 border-t border-slate-200 flex items-baseline justify-between">
-            <span class="text-2xl font-extrabold text-slate-900">R48,000</span>
-            <span class="text-xs text-slate-500">160 hrs &times; R300/hr</span>
+            <div>
+              <span id="phase7TotalDisplay" class="text-2xl font-extrabold text-slate-900">R48,000</span>
+              <span id="phase7AddonNote" class="text-xs text-slate-500 ml-2">Base Phase 7</span>
+            </div>
+            <span class="text-xs text-slate-500">160 hrs base @ R300/hr</span>
           </div>
         </div>
       </div>
@@ -598,7 +650,7 @@
           </thead>
           <tbody class="divide-y divide-slate-200 text-slate-800">
             <tr class="hover:bg-blue-50/40">
-              <td class="py-2.5 px-4 font-medium border-r border-slate-200">Phase 1: Call, Crew, Accurate Timesheets &amp; Rates</td>
+              <td class="py-2.5 px-4 font-medium border-r border-slate-200">Phase 1: Call, Crew Logging, Rates &amp; Timesheets</td>
               <td class="py-2.5 px-4 text-slate-500 border-r border-slate-200">System 1 Core</td>
               <td class="py-2.5 px-4 text-right border-r border-slate-200">105</td>
               <td class="py-2.5 px-4 text-right border-r border-slate-200">R300</td>
@@ -662,15 +714,15 @@
               <td class="py-2.5 px-4 text-slate-600">2–4 Weeks</td>
             </tr>
             <tr class="hover:bg-slate-50">
-              <td class="py-2.5 px-4 font-medium border-r border-slate-200">Phase 6: HR &amp; Employee Document Expiry Alerts</td>
+              <td class="py-2.5 px-4 font-medium border-r border-slate-200">Phase 6 Base: HR Profiles, Vault, Expiry Alerts &amp; Basic Leave</td>
               <td class="py-2.5 px-4 text-slate-500 border-r border-slate-200">Future Phase</td>
               <td class="py-2.5 px-4 text-right border-r border-slate-200">150</td>
               <td class="py-2.5 px-4 text-right border-r border-slate-200">R300</td>
               <td class="py-2.5 px-4 text-right font-semibold border-r border-slate-200">R45,000</td>
-              <td class="py-2.5 px-4 text-slate-600">4–6 Weeks</td>
+              <td class="py-2.5 px-4 text-slate-600">5–7 Weeks</td>
             </tr>
             <tr class="hover:bg-slate-50">
-              <td class="py-2.5 px-4 font-medium border-r border-slate-200">Phase 7: Stock Management, Logistics &amp; Control</td>
+              <td class="py-2.5 px-4 font-medium border-r border-slate-200">Phase 7 Base: Stock Management, Logistics &amp; Control</td>
               <td class="py-2.5 px-4 text-slate-500 border-r border-slate-200">Future Phase</td>
               <td class="py-2.5 px-4 text-right border-r border-slate-200">160</td>
               <td class="py-2.5 px-4 text-right border-r border-slate-200">R300</td>
@@ -678,12 +730,36 @@
               <td class="py-2.5 px-4 text-slate-600">6–8 Weeks</td>
             </tr>
             <tr class="bg-slate-100 font-bold text-slate-900">
-              <td class="py-2.5 px-4 border-r border-slate-200">Subtotal — Full Platform Roadmap (All Phases + Add-Ons)</td>
+              <td class="py-2.5 px-4 border-r border-slate-200">Subtotal — Base Platform Roadmap (All Phases + Core Add-Ons)</td>
               <td class="py-2.5 px-4 border-r border-slate-200">Development</td>
               <td class="py-2.5 px-4 text-right border-r border-slate-200">~733</td>
               <td class="py-2.5 px-4 text-right border-r border-slate-200">R300</td>
               <td class="py-2.5 px-4 text-right border-r border-slate-200">R220,000</td>
               <td class="py-2.5 px-4">Phased</td>
+            </tr>
+            <tr class="hover:bg-emerald-50/40 text-slate-700">
+              <td class="py-2.5 px-4 border-r border-slate-200">Optional Phase 6 Add-On: Self-Service Payslip &amp; Tax-Cert Vault</td>
+              <td class="py-2.5 px-4 text-slate-500 border-r border-slate-200">HR Add-On</td>
+              <td class="py-2.5 px-4 text-right border-r border-slate-200">~33</td>
+              <td class="py-2.5 px-4 text-right border-r border-slate-200">R300</td>
+              <td class="py-2.5 px-4 text-right font-semibold border-r border-slate-200">+R10,000</td>
+              <td class="py-2.5 px-4 text-slate-600">If Selected</td>
+            </tr>
+            <tr class="hover:bg-blue-50/40 text-slate-700">
+              <td class="py-2.5 px-4 border-r border-slate-200">Optional Phase 6 Add-On: Advanced Leave &amp; Call-Clash Rules</td>
+              <td class="py-2.5 px-4 text-slate-500 border-r border-slate-200">HR Add-On</td>
+              <td class="py-2.5 px-4 text-right border-r border-slate-200">~27</td>
+              <td class="py-2.5 px-4 text-right border-r border-slate-200">R300</td>
+              <td class="py-2.5 px-4 text-right font-semibold border-r border-slate-200">+R8,000</td>
+              <td class="py-2.5 px-4 text-slate-600">If Selected</td>
+            </tr>
+            <tr class="hover:bg-amber-50/40 text-slate-700">
+              <td class="py-2.5 px-4 border-r border-slate-200">Optional Phase 7 Add-On: Equipment &amp; Vehicle Wear Timelines</td>
+              <td class="py-2.5 px-4 text-slate-500 border-r border-slate-200">Stock Add-On</td>
+              <td class="py-2.5 px-4 text-right border-r border-slate-200">~25</td>
+              <td class="py-2.5 px-4 text-right border-r border-slate-200">R300</td>
+              <td class="py-2.5 px-4 text-right font-semibold border-r border-slate-200">+R7,500</td>
+              <td class="py-2.5 px-4 text-slate-600">If Selected</td>
             </tr>
             <tr class="bg-amber-50/70">
               <td class="py-2.5 px-4 font-semibold text-amber-900 border-r border-slate-200">Referral &amp; Project Origination Fee (Payable to Verndell Khan)</td>
@@ -694,7 +770,7 @@
               <td class="py-2.5 px-4 text-amber-800">On Initiation</td>
             </tr>
             <tr class="bg-slate-900 text-white font-extrabold text-base">
-              <td class="py-3.5 px-4 border-r border-slate-700">GRAND TOTAL (Full Roadmap + Referral Fee)</td>
+              <td class="py-3.5 px-4 border-r border-slate-700">GRAND TOTAL (Base Roadmap + Referral Fee; excl. Optional Add-Ons)</td>
               <td class="py-3.5 px-4 border-r border-slate-700">All-In</td>
               <td class="py-3.5 px-4 text-right border-r border-slate-700">~733</td>
               <td class="py-3.5 px-4 text-right border-r border-slate-700">R300</td>
@@ -705,27 +781,27 @@
         </table>
       </div>
       <p class="text-xs text-slate-500 mt-3">
-        <strong>Note:</strong> Third-party cloud &amp; API usage (Azure hosting, SQL, Blob Storage, distance/maps, email, verification APIs) is billed directly to 3 Core Electrical's own accounts at cost with zero markup.
+        <strong>Note:</strong> All third-party cloud hosting, database, storage, maps/distance API, email, and verification fees are paid directly by <strong>3 Core Electrical</strong> at cost with zero markup (see Slide 6 for indicative monthly ranges).
       </p>
     </div>
   </section>
 
   <!-- ========================================== -->
-  <!-- SLIDE 6: PAYMENT CALCULATOR & RETAINER     -->
+  <!-- SLIDE 6: PAYMENT, HOSTING, DB & RETAINER   -->
   <!-- ========================================== -->
   <section id="6" data-slide="6" class="slide bg-white border-b border-slate-200/80">
     <div class="max-w-6xl mx-auto w-full">
       <div class="mb-8">
-        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">06 / Payment &amp; Support</span>
-        <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 mt-2">20 / 80 Milestones &amp; Tiered Support Retainer</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-blue-600">06 / Payment, Hosting, Architecture &amp; Support</span>
+        <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 mt-2">20 / 80 Milestones, DB Choice &amp; Scaling Retainer</h2>
         <p class="text-slate-600 mt-2 max-w-3xl">
           <strong>Development billing:</strong> 20% deposit to start a phase, 80% on delivery.
-          <strong>Post-launch:</strong> R2,000/month base retainer, scaling by <strong>+R500 per phase</strong> as each new module goes live.
+          <strong>Infrastructure:</strong> Hosting, storage &amp; APIs are billed directly to 3 Core Electrical's own accounts (indicative <strong>R1,500–R6,500+/mo</strong> for Single DB, or higher for isolated databases).
         </p>
       </div>
 
       <!-- Interactive Calculator -->
-      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm mb-8">
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm mb-6">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
           <div>
             <h3 class="font-bold text-slate-900 text-lg">20 / 80 Build Payment Calculator</h3>
@@ -739,9 +815,10 @@
             <option value="21000">Phase 3: Facial Recognition — R21,000</option>
             <option value="16500">Phase 4: Vehicle, Distance &amp; Fuel — R16,500</option>
             <option value="19500">Phase 5: Profitability &amp; Reports — R19,500</option>
-            <option value="45000">Phase 6: HR &amp; Document Expiry — R45,000</option>
-            <option value="48000">Phase 7: Stock &amp; Logistics — R48,000</option>
-            <option value="220000">Full Roadmap (No Referral) — R220,000</option>
+            <option value="phase6_synced">Phase 6 (Base + Selected HR Add-Ons)</option>
+            <option value="phase7_synced">Phase 7 (Base + Selected Stock Add-On)</option>
+            <option value="48000">Phase 7 Base Only — R48,000</option>
+            <option value="220000">Base Roadmap Subtotal — R220,000</option>
           </select>
         </div>
 
@@ -759,22 +836,69 @@
         </div>
       </div>
 
-      <!-- Tiered Retainer Table -->
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <div class="lg:col-span-2 bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
-          <div class="bg-slate-900 text-white px-5 py-3 flex items-center justify-between">
-            <span class="font-bold text-sm">Monthly Support Retainer Scaling (+R500 per Live Phase)</span>
-            <span class="text-xs text-emerald-400">Overage: R325 / hr</span>
+      <!-- Client-Paid Hosting & Database Architecture Comparison -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+        <div class="bg-emerald-50/50 border-2 border-emerald-300 rounded-2xl p-5 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-emerald-600 text-white text-xs font-bold">Recommended to Minimise Cost</span>
+            <span class="text-xs font-bold text-emerald-800">Est. R1,500–R6,500+/mo</span>
           </div>
-          <table class="w-full text-left text-sm">
-            <tbody class="divide-y divide-slate-200">
-              <tr><td class="py-2.5 px-5 font-medium">Base / Phase 1 Live</td><td class="py-2.5 px-5 text-slate-500">Auth, calls, timesheets, Excel</td><td class="py-2.5 px-5 text-right font-bold">R2,000 / mo</td></tr>
-              <tr><td class="py-2.5 px-5 font-medium">Phase 2 Live</td><td class="py-2.5 px-5 text-slate-500">+ Material &amp; equipment logging</td><td class="py-2.5 px-5 text-right font-bold">R2,500 / mo</td></tr>
-              <tr><td class="py-2.5 px-5 font-medium">Phase 3 Live</td><td class="py-2.5 px-5 text-slate-500">+ Facial recognition &amp; POPIA logs</td><td class="py-2.5 px-5 text-right font-bold">R3,000 / mo</td></tr>
-              <tr><td class="py-2.5 px-5 font-medium">Phase 4 Live</td><td class="py-2.5 px-5 text-slate-500">+ Vehicles, distance API &amp; fuel</td><td class="py-2.5 px-5 text-right font-bold">R3,500 / mo</td></tr>
-              <tr class="bg-emerald-50/60"><td class="py-2.5 px-5 font-bold text-emerald-900">Phase 5 Live (Full System 1 Post-Launch)</td><td class="py-2.5 px-5 text-emerald-800">All 5 core modules + profitability</td><td class="py-2.5 px-5 text-right font-extrabold text-emerald-700">R4,000 / mo</td></tr>
-            </tbody>
-          </table>
+          <h3 class="text-lg font-bold text-slate-900 mb-1.5">Option A: Single Database (Schema-Separated)</h3>
+          <p class="text-xs sm:text-sm text-slate-700 mb-2">One central SQL database with logical module separation and strict role/access controls.</p>
+          <ul class="text-xs sm:text-sm text-slate-700 space-y-1 list-disc pl-4">
+            <li><strong>Benefits:</strong> Lowest monthly hosting/backup bill; fast cross-module reporting (calls, crew rates, stock deductions, profitability); simpler transactions.</li>
+            <li><strong>Trade-off:</strong> A severe database outage or bad migration affects all modules at once.</li>
+          </ul>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-300 rounded-2xl p-5 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-slate-800 text-white text-xs font-bold">When Isolation Matters</span>
+            <span class="text-xs font-bold text-slate-700">Higher Multi-DB Cost</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-1.5">Option B: Separate Databases (or Elastic Pool)</h3>
+          <p class="text-xs sm:text-sm text-slate-700 mb-2">Dedicated databases per system/domain (e.g., Ops vs. HR/Vault vs. Stock), or an Azure SQL Elastic Pool middle ground.</p>
+          <ul class="text-xs sm:text-sm text-slate-700 space-y-1 list-disc pl-4">
+            <li><strong>Benefits:</strong> Fault isolation (one DB issue won't take down other modules) and cleaner POPIA/HR separation.</li>
+            <li><strong>Trade-off:</strong> Multiplies compute/backup costs (unless pooled) and adds cross-DB sync/reporting overhead.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Visual Scaling Retainer Ladder + Ad-Hoc Card -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="lg:col-span-2 bg-slate-900 text-white rounded-2xl p-6 shadow-md">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">System Footprint Scaling</span>
+              <h3 class="text-lg font-bold">Monthly Support Retainer Ladder (+R500 / Live Phase)</h3>
+            </div>
+            <span class="text-xs bg-white/10 border border-white/15 px-3 py-1 rounded-full text-slate-200">Overage: R325 / hr</span>
+          </div>
+
+          <div class="space-y-3.5 text-sm">
+            <div>
+              <div class="flex justify-between mb-1"><span class="font-medium text-slate-200">Tier 1 — Phase 1 Live <span class="text-slate-400 font-normal">(Auth, calls, crew timesheets, Excel)</span></span><span class="font-bold text-white">R2,000 / mo</span></div>
+              <div class="h-2.5 rounded-full bg-slate-800 overflow-hidden"><div class="h-full w-1/5 bg-blue-500 rounded-full"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span class="font-medium text-slate-200">Tier 2 — Phase 2 Live <span class="text-slate-400 font-normal">(+ Material &amp; equipment cost ledger)</span></span><span class="font-bold text-white">R2,500 / mo</span></div>
+              <div class="h-2.5 rounded-full bg-slate-800 overflow-hidden"><div class="h-full w-2/5 bg-blue-500 rounded-full"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span class="font-medium text-slate-200">Tier 3 — Phase 3 Live <span class="text-slate-400 font-normal">(+ Biometrics, POPIA consent &amp; audit logs)</span></span><span class="font-bold text-white">R3,000 / mo</span></div>
+              <div class="h-2.5 rounded-full bg-slate-800 overflow-hidden"><div class="h-full w-3/5 bg-cyan-400 rounded-full"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span class="font-medium text-slate-200">Tier 4 — Phase 4 Live <span class="text-slate-400 font-normal">(+ Vehicles, distance API caching &amp; fuel)</span></span><span class="font-bold text-white">R3,500 / mo</span></div>
+              <div class="h-2.5 rounded-full bg-slate-800 overflow-hidden"><div class="h-full w-4/5 bg-emerald-400 rounded-full"></div></div>
+            </div>
+            <div class="bg-emerald-500/10 border border-emerald-400/30 rounded-xl p-3">
+              <div class="flex justify-between mb-1"><span class="font-bold text-emerald-300">Tier 5 — Phase 5 Live (Full System 1) <span class="text-emerald-100/80 font-normal">(+ Profitability &amp; staff reports)</span></span><span class="font-extrabold text-emerald-300">R4,000 / mo</span></div>
+              <div class="h-2.5 rounded-full bg-slate-800 overflow-hidden"><div class="h-full w-full bg-gradient-to-r from-blue-500 to-emerald-400 rounded-full"></div></div>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400 mt-4">Retainer rises by +R500 per live phase because managing more systems means more DB objects, APIs, security checks &amp; regression testing. Future P6/P7 care tiers are scoped once commissioned.</p>
         </div>
 
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col justify-between shadow-sm">
@@ -805,12 +929,12 @@
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8 text-sm">
         <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5">
-          <h3 class="font-bold text-white mb-1.5">POPIA &amp; Biometric Consent</h3>
-          <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">Facial recognition is special personal information under POPIA (Section 26). The app includes consent tracking, encrypted references, and a non-biometric fallback; 3 Core Electrical collects signed staff consent forms before enrollment.</p>
+          <h3 class="font-bold text-white mb-1.5">POPIA, Hosting &amp; DB Selection</h3>
+          <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">Facial recognition and HR/payslip vaults handle sensitive personal data under POPIA. 3 Core Electrical selects Single DB (cost-optimised) or Separate DBs (isolation) and pays cloud/API bills directly at cost; staff consent forms are collected prior to enrollment.</p>
         </div>
         <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5">
-          <h3 class="font-bold text-white mb-1.5">Change-Control &amp; Exclusions</h3>
-          <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">Anything not explicitly listed under <em>"What IS Included"</em> is out of scope—including hardware procurement, historical paper data entry, and new post-signoff features (quoted separately at R300/hr during build).</p>
+          <h3 class="font-bold text-white mb-1.5">Reporting Scope, Change Control &amp; Exclusions</h3>
+          <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">Every phase includes a dedicated Reports page and Excel (.xlsx) exports. Base Phase 6 &amp; 7 stay inside the R220,000 roadmap; optional self-service payslip vaults, advanced leave rules, and asset-wear timelines are priced as add-ons. Hardware and paper data entry are excluded.</p>
         </div>
       </div>
 
@@ -903,10 +1027,18 @@
       });
 
       const CORE_TOTAL = 105000;
+      const PHASE6_BASE = 45000;
+      const PHASE7_BASE = 48000;
       const addonToggles = Array.from(document.querySelectorAll('.addon-toggle'));
+      const hrAddonToggles = Array.from(document.querySelectorAll('.hr-addon-toggle'));
+      const p7AddonToggles = Array.from(document.querySelectorAll('.p7-addon-toggle'));
       const system1Total = document.getElementById('system1Total');
       const system1Subtitle = document.getElementById('system1Subtitle');
       const system1Badge = document.getElementById('system1Badge');
+      const phase6TotalDisplay = document.getElementById('phase6TotalDisplay');
+      const phase6AddonNote = document.getElementById('phase6AddonNote');
+      const phase7TotalDisplay = document.getElementById('phase7TotalDisplay');
+      const phase7AddonNote = document.getElementById('phase7AddonNote');
       const phaseSelect = document.getElementById('phaseSelect');
       const calcScopeLabel = document.getElementById('calcScopeLabel');
       const depositAmt = document.getElementById('depositAmt');
@@ -920,17 +1052,57 @@
         return CORE_TOTAL + addonToggles.reduce((sum, el) => sum + (el.checked ? Number(el.dataset.price || 0) : 0), 0);
       }
 
+      function getSyncedPhase6Total() {
+        return PHASE6_BASE + hrAddonToggles.reduce((sum, el) => sum + (el.checked ? Number(el.dataset.price || 0) : 0), 0);
+      }
+
+      function getSyncedPhase7Total() {
+        return PHASE7_BASE + p7AddonToggles.reduce((sum, el) => sum + (el.checked ? Number(el.dataset.price || 0) : 0), 0);
+      }
+
       function updateCalculator() {
-        const syncedTotal = getSyncedSystem1Total();
+        const syncedSys1 = getSyncedSystem1Total();
+        const syncedP6 = getSyncedPhase6Total();
+        const syncedP7 = getSyncedPhase7Total();
         const selected = phaseSelect ? phaseSelect.value : 'synced';
-        const amount = selected === 'synced' ? syncedTotal : Number(selected) || CORE_TOTAL;
+
+        let amount = syncedSys1;
+        let label = `Synced with your System 1 total (${formatZar(syncedSys1)})`;
+
+        if (selected === 'phase6_synced') {
+          amount = syncedP6;
+          label = `Synced Phase 6 total (${formatZar(syncedP6)})`;
+        } else if (selected === 'phase7_synced') {
+          amount = syncedP7;
+          label = `Synced Phase 7 total (${formatZar(syncedP7)})`;
+        } else if (selected !== 'synced') {
+          amount = Number(selected) || CORE_TOTAL;
+          label = `Fixed selection (${formatZar(amount)})`;
+        }
+
         if (depositAmt) depositAmt.textContent = formatZar(amount * 0.2);
         if (deliveryAmt) deliveryAmt.textContent = formatZar(amount * 0.8);
-        if (calcScopeLabel) {
-          calcScopeLabel.textContent = selected === 'synced'
-            ? `Synced with your System 1 total (${formatZar(syncedTotal)})`
-            : `Fixed selection (${formatZar(amount)})`;
+        if (calcScopeLabel) calcScopeLabel.textContent = label;
+      }
+
+      function updatePhase6UI() {
+        const total = getSyncedPhase6Total();
+        const extra = total - PHASE6_BASE;
+        if (phase6TotalDisplay) phase6TotalDisplay.textContent = formatZar(total);
+        if (phase6AddonNote) {
+          phase6AddonNote.textContent = extra > 0 ? `Includes +${formatZar(extra)} HR add-ons` : 'Base Phase 6 (in R220k roadmap)';
         }
+        updateCalculator();
+      }
+
+      function updatePhase7UI() {
+        const total = getSyncedPhase7Total();
+        const extra = total - PHASE7_BASE;
+        if (phase7TotalDisplay) phase7TotalDisplay.textContent = formatZar(total);
+        if (phase7AddonNote) {
+          phase7AddonNote.textContent = extra > 0 ? `Includes +${formatZar(extra)} stock add-on` : 'Base Phase 7 (in R220k roadmap)';
+        }
+        updateCalculator();
       }
 
       function updateAddOnsUI() {
@@ -955,8 +1127,12 @@
       }
 
       addonToggles.forEach((el) => el.addEventListener('change', updateAddOnsUI));
+      hrAddonToggles.forEach((el) => el.addEventListener('change', updatePhase6UI));
+      p7AddonToggles.forEach((el) => el.addEventListener('change', updatePhase7UI));
       if (phaseSelect) phaseSelect.addEventListener('change', updateCalculator);
       updateAddOnsUI();
+      updatePhase6UI();
+      updatePhase7UI();
     })();
   </script>
 </body>
